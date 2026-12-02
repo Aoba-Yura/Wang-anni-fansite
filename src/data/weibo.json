@@ -2,6 +2,460 @@
   "schema_version": 2,
   "records": [
     {
+      "id": "5371028614418931",
+      "raw": {
+        "id": "5371028614418931",
+        "mid": "5371028614418931",
+        "bid": "RtNMhixz5",
+        "created_at": "Mon Nov 30 19:01:13 +0800 2026",
+        "text": "#安妮的小日记本# \n《假如变成三天兔子》——TSH48王安妮\nAKB48TeamSH王安妮",
+        "source": "AKB48TeamSH王安妮超话",
+        "client_source": "iPhone 17",
+        "region_name": "发布于 北京",
+        "reposts_count": 5,
+        "comments_count": 29,
+        "attitudes_count": 108,
+        "pic_num": 9,
+        "media_summary": "九张实况照片。画面包括白裙兔耳手势、11月28日新歌应援展板、签售桌前的个人名牌，以及狐厂活动屏幕和狐狸装置。",
+        "pics": [
+          {
+            "pid": "008bNUxAly1ijkf7eubfsj32c03404qq",
+            "type": "livephoto",
+            "url": "https://wx4.sinaimg.cn/mw2000/008bNUxAly1ijkf7eubfsj32c03404qq.jpg",
+            "width": 2048,
+            "height": 2730,
+            "video": "https://livephoto.us.sinaimg.cn/003334Tqjx08CMdbsUyQ0f0f01008KVN0k01.mov"
+          },
+          {
+            "pid": "008bNUxAly1ijkf7gp9ojj33b04eo7wk",
+            "type": "livephoto",
+            "url": "https://wx2.sinaimg.cn/mw2000/008bNUxAly1ijkf7gp9ojj33b04eo7wk.jpg",
+            "width": 2048,
+            "height": 2730,
+            "video": "https://livephoto.us.sinaimg.cn/001A0opQjx08CMdbViYw0f0f01004t6W0k01.mov"
+          },
+          {
+            "pid": "008bNUxAly1ijkf7intymj32c03401ky",
+            "type": "livephoto",
+            "url": "https://wx4.sinaimg.cn/mw2000/008bNUxAly1ijkf7intymj32c03401ky.jpg",
+            "width": 2048,
+            "height": 2730,
+            "video": "https://livephoto.us.sinaimg.cn/003qLEtcjx08CMdc5N7q0f0f0100bCbL0k01.mov"
+          },
+          {
+            "pid": "008bNUxAly1ijkf7kntasj33s02u0npe",
+            "type": "livephoto",
+            "url": "https://wx2.sinaimg.cn/mw2000/008bNUxAly1ijkf7kntasj33s02u0npe.jpg",
+            "width": 2048,
+            "height": 1536,
+            "video": "https://livephoto.us.sinaimg.cn/003no8shjx08CMdcjJfF0f0f01006Yir0k01.mov"
+          },
+          {
+            "pid": "008bNUxAly1ijkf7m92y9j31sc2dsnpd",
+            "type": "livephoto",
+            "url": "https://wx4.sinaimg.cn/mw2000/008bNUxAly1ijkf7m92y9j31sc2dsnpd.jpg",
+            "width": 2048,
+            "height": 2730,
+            "video": "https://livephoto.us.sinaimg.cn/004hja2kjx08CMdcuJhB0f0f0100a6E20k01.mov"
+          },
+          {
+            "pid": "008bNUxAly1ijkf7ouz5pj33s02u0hdv",
+            "type": "livephoto",
+            "url": "https://wx2.sinaimg.cn/mw2000/008bNUxAly1ijkf7ouz5pj33s02u0hdv.jpg",
+            "width": 2048,
+            "height": 1536,
+            "video": "https://livephoto.us.sinaimg.cn/001Fa8BSjx08CMdcOOGb0f0f010029CM0k01.mov"
+          },
+          {
+            "pid": "008bNUxAly1ijkf7qj39ej32c03401ky",
+            "type": "livephoto",
+            "url": "https://wx2.sinaimg.cn/mw2000/008bNUxAly1ijkf7qj39ej32c03401ky.jpg",
+            "width": 2048,
+            "height": 2730,
+            "video": "https://livephoto.us.sinaimg.cn/002l1SvDjx08CMdcWJSg0f0f010035WT0k01.mov"
+          },
+          {
+            "pid": "008bNUxAly1ijkf7sm0lfj33b04eonpg",
+            "type": "livephoto",
+            "url": "https://wx4.sinaimg.cn/mw2000/008bNUxAly1ijkf7sm0lfj33b04eonpg.jpg",
+            "width": 2048,
+            "height": 2730,
+            "video": "https://livephoto.us.sinaimg.cn/0041LUVNjx08CMddfdnh0f0f0100aI7T0k01.mov"
+          },
+          {
+            "pid": "008bNUxAly1ijkf7uslesj33b04eonpf",
+            "type": "livephoto",
+            "url": "https://wx4.sinaimg.cn/mw2000/008bNUxAly1ijkf7uslesj33b04eonpf.jpg",
+            "width": 2048,
+            "height": 2730,
+            "video": "https://livephoto.us.sinaimg.cn/001TUsRpjx08CMddy3EQ0f0f01009m9I0k01.mov"
+          }
+        ]
+      },
+      "display": {
+        "date": "2026-11-30",
+        "platform": "weibo",
+        "tag": "安妮的小日记本",
+        "title": "从新歌首演到狐厂的兔子相册",
+        "excerpt": "《假如变成三天兔子》——TSH48王安妮",
+        "note": "王安妮在当天直播预告之后发布九张实况照片。配图把新歌应援展板、签售桌前的留影和狐厂现场串在一起。",
+        "source": "https://m.weibo.cn/status/RtNMhixz5",
+        "kind": "个人日记",
+        "post_id": "5371028614418931",
+        "published_at": "Mon Nov 30 19:01:13 +0800 2026",
+        "related_posts": [
+          "5369873498375979",
+          "5370913257425016"
+        ],
+        "confidence": "high",
+        "review_status": "manually_reviewed"
+      }
+    },
+    {
+      "id": "5370913257425016",
+      "raw": {
+        "id": "5370913257425016",
+        "mid": "5370913257425016",
+        "bid": "RtKMdv9Ak",
+        "created_at": "Mon Nov 30 11:22:50 +0800 2026",
+        "text": "来🦊和《第一只兔子》见面吧💕",
+        "source": "iPhone 17",
+        "region_name": "发布于 北京",
+        "reposts_count": 4,
+        "comments_count": 4,
+        "attitudes_count": 13,
+        "pic_num": 0,
+        "retweeted_status": {
+          "id": "5370900431504396",
+          "mid": "5370900431504396",
+          "bid": "RtKrx6jms",
+          "created_at": "Mon Nov 30 10:31:52 +0800 2026",
+          "edit_at": "Mon Nov 30 10:34:25 +0800 2026",
+          "user": {
+            "id": "6395178860",
+            "screen_name": "TSH48"
+          },
+          "source": "TSH48组合超话",
+          "region_name": "发布于 上海",
+          "text": "AKB48TeamSHTSH48组合 \n今天@桂楚楚-TSH48- @黄桢璇-TSH48 @王安妮-TSH48 14:30降空降🦊厂，大家一起来看吧～",
+          "pic_num": 1,
+          "pics": [
+            {
+              "pid": "006YNwa8gy1ijk0i2dth3j30xi0gkn0a",
+              "url": "https://wx1.sinaimg.cn/mw2000/006YNwa8gy1ijk0i2dth3j30xi0gkn0a.jpg",
+              "width": 1206,
+              "height": 596
+            }
+          ],
+          "media_summary": "狐厂直播预约卡片，显示新歌《最初的兔子》和11月30日14:30。"
+        }
+      },
+      "display": {
+        "date": "2026-11-30",
+        "platform": "weibo",
+        "tag": "最初的兔子",
+        "title": "狐厂直播当天，提醒下午见",
+        "excerpt": "来🦊和《第一只兔子》见面吧💕",
+        "note": "继11月26日的预告后，王安妮再次转发团方消息，提醒观众当天14:30收看她与桂楚楚、黄桢璇参加的狐厂直播。她在转发语中写作《第一只兔子》，预约图上写作《最初的兔子》。",
+        "source": "https://m.weibo.cn/status/RtKMdv9Ak",
+        "kind": "直播预告",
+        "post_id": "5370913257425016",
+        "published_at": "Mon Nov 30 11:22:50 +0800 2026",
+        "related_posts": [
+          "5369493790393077"
+        ],
+        "confidence": "high",
+        "review_status": "manually_reviewed"
+      }
+    },
+    {
+      "id": "5369873498375979",
+      "raw": {
+        "id": "5369873498375979",
+        "mid": "5369873498375979",
+        "bid": "RtjJbz8Yr",
+        "created_at": "Fri Nov 27 14:31:12 +0800 2026",
+        "text": "明天来看🐰✨//@TSH48:期待和大家在线上见面哦～✨",
+        "author_text": "明天来看🐰✨",
+        "pidstr": "5369864407745226",
+        "source": "iPhone 17",
+        "region_name": "发布于 上海",
+        "reposts_count": 3,
+        "comments_count": 3,
+        "attitudes_count": 19,
+        "pic_num": 0,
+        "retweeted_status": {
+          "id": "5369473070794738",
+          "mid": "5369473070794738",
+          "bid": "Rt9jl3kKm",
+          "created_at": "Thu Nov 26 12:00:03 +0800 2026",
+          "user": {
+            "id": "2939235540",
+            "screen_name": "酷狗直播"
+          },
+          "source": "TSH48组合超话",
+          "region_name": "发布于 广东",
+          "isLongText": true,
+          "full_text": "🐰11月28日 13:30《最初的兔子》新歌初披露直播活动即将开始，鹅票票直播门票火热售票ing>>【网页链接】，套餐含直播门票+酷狗超级VIP+回放，还有超多抽奖福利等你解锁，带着这歌关于勇气与奔赴的故事，与@TSH48 线上见面吧✨TSH48组合 #最初的兔子# #TME首唱会# 酷狗直播的微博视频",
+          "links": [
+            {
+              "label": "网页链接",
+              "url": "https://weibo.cn/sinaurl?u=https%3A%2F%2Ft1.kugou.com%2F1GbMLd0G7V3"
+            }
+          ],
+          "pic_num": 0,
+          "video": {
+            "object_id": "1034:5369183882379333",
+            "title": "酷狗直播的微博视频",
+            "url": "https://video.weibo.com/show?fid=1034%3A5369183882379333&luicode=20000061&lfid=5369873498375979&launchid=10000360-page_H5",
+            "cover": "https://wx1.sinaimg.cn/orj480/af312cd4gy1ijejd9pghbj21hc0u079n.jpg",
+            "duration_seconds": 40.147
+          }
+        }
+      },
+      "display": {
+        "date": "2026-11-27",
+        "platform": "weibo",
+        "tag": "最初的兔子",
+        "title": "邀观众线上看《最初的兔子》首演",
+        "excerpt": "明天来看🐰✨",
+        "note": "王安妮经TSH48账号转发酷狗直播公告，邀请观众观看新歌初披露。公告所列直播时间为11月28日13:30。",
+        "source": "https://m.weibo.cn/status/RtjJbz8Yr",
+        "kind": "新曲相关",
+        "post_id": "5369873498375979",
+        "published_at": "Fri Nov 27 14:31:12 +0800 2026",
+        "related_posts": [
+          "5368869134009746"
+        ],
+        "confidence": "high",
+        "review_status": "manually_reviewed"
+      }
+    },
+    {
+      "id": "5369493790393077",
+      "raw": {
+        "id": "5369493790393077",
+        "mid": "5369493790393077",
+        "bid": "Rt9QL1EfX",
+        "created_at": "Thu Nov 26 13:22:23 +0800 2026",
+        "text": "🐰&amp;🦊 💕",
+        "raw_text": "🐰&🦊 💕",
+        "source": "iPhone 17",
+        "region_name": "发布于 上海",
+        "reposts_count": 3,
+        "comments_count": 4,
+        "attitudes_count": 26,
+        "pic_num": 0,
+        "retweeted_status": {
+          "id": "5369485942853657",
+          "mid": "5369485942853657",
+          "bid": "Rt9E6bYmJ",
+          "created_at": "Thu Nov 26 12:51:12 +0800 2026",
+          "user": {
+            "id": "6395178860",
+            "screen_name": "TSH48"
+          },
+          "source": "AKB48TeamSH超话",
+          "region_name": "发布于 上海",
+          "text": "AKB48TeamSHTSH48组合 \n11月30日，@桂楚楚-TSH48- @王安妮-TSH48 @黄桢璇-TSH48 将带着《最初的兔子》空降狐厂🦊 大家不仅准备了精彩的舞蹈，还有一大波惊喜正在路上✨期待见面吧～ TSH48的微博视频",
+          "pic_num": 0,
+          "video": {
+            "object_id": "1034:5369484425494586",
+            "title": "TSH48的微博视频",
+            "url": "https://video.weibo.com/show?fid=1034%3A5369484425494586&luicode=20000061&lfid=5369493790393077&launchid=10000360-page_H5",
+            "cover": "https://wx2.sinaimg.cn/orj480/006YNwa8ly1ijfi1vh3p9j31hc0u0q4k.jpg",
+            "duration_seconds": 27.05
+          }
+        }
+      },
+      "display": {
+        "date": "2026-11-26",
+        "platform": "weibo",
+        "tag": "最初的兔子",
+        "title": "预告与桂楚楚、黄桢璇做客狐厂",
+        "excerpt": "🐰&🦊 💕",
+        "note": "王安妮转发TSH48的视频预告。按团方公告，她与桂楚楚、黄桢璇将于11月30日带着《最初的兔子》做客狐厂，并带来舞蹈表演。",
+        "source": "https://m.weibo.cn/status/Rt9QL1EfX",
+        "kind": "直播预告",
+        "post_id": "5369493790393077",
+        "published_at": "Thu Nov 26 13:22:23 +0800 2026",
+        "related_posts": [
+          "5368869134009746"
+        ],
+        "confidence": "high",
+        "review_status": "manually_reviewed"
+      }
+    },
+    {
+      "id": "5368869134009746",
+      "raw": {
+        "id": "5368869134009746",
+        "mid": "5368869134009746",
+        "bid": "RsTBfgP7k",
+        "created_at": "Tue Nov 24 20:00:12 +0800 2026",
+        "source": "AKB48TeamSH王安妮超话",
+        "client_source": "iPhone 17",
+        "region_name": "发布于 上海",
+        "isLongText": true,
+        "full_text": "𝓕𝓲𝓻𝓼𝓽 𝓡𝓪𝓫𝓫𝓲𝓽 ⭑ 王安妮\n\n¸♬·¯·♩¸¸♪·¯·♫¸¸¸♬·¯·♩¸¸♪·¯·♫¸¸\n\n🐇 不去任凭空想勾勒\n                             未知的世界*🤲🏻\n\n¸♬·¯·♩¸¸♪·¯·♫¸¸¸♬·¯·♩¸¸♪·¯·♫¸¸\n\n🌟 距离《最初的兔子》音源上线&初披露舞台还有4天  ——— \n敬请期待 ‧₊˚⋆♡̷☆₊\n\n#最初的兔子#AKB48TeamSH王安妮#TSH48##TSH48秋日单曲合集# 王安妮-TSH48的微博视频",
+        "reposts_count": 3,
+        "comments_count": 12,
+        "attitudes_count": 80,
+        "pic_num": 0,
+        "video": {
+          "object_id": "1034:5367782951551017",
+          "title": "王安妮-TSH48的微博视频",
+          "url": "https://video.weibo.com/show?fid=1034%3A5367782951551017&luicode=20000061&lfid=5368869134009746&launchid=10000360-page_H5",
+          "cover": "https://wx2.sinaimg.cn/orj480/008bNUxAgy1ija2jad2fdj31o0281npd.jpg",
+          "duration_seconds": 13.119
+        }
+      },
+      "display": {
+        "date": "2026-11-24",
+        "platform": "weibo",
+        "tag": "最初的兔子",
+        "title": "《最初的兔子》四天倒计时",
+        "excerpt": "距离《最初的兔子》音源上线&初披露舞台还有4天",
+        "note": "同日转发个人预告照后，王安妮又发布一段约13秒的视频，为歌曲上线和首次舞台演出倒计时。",
+        "source": "https://m.weibo.cn/status/RsTBfgP7k",
+        "kind": "新曲相关",
+        "post_id": "5368869134009746",
+        "published_at": "Tue Nov 24 20:00:12 +0800 2026",
+        "related_posts": [
+          "5368750364952890"
+        ],
+        "confidence": "high",
+        "review_status": "manually_reviewed"
+      }
+    },
+    {
+      "id": "5368845831244565",
+      "raw": {
+        "id": "5368845831244565",
+        "mid": "5368845831244565",
+        "bid": "RsSZF5dLD",
+        "created_at": "Tue Nov 24 18:27:37 +0800 2026",
+        "text": "一些梦幻联动来了[馋嘴]",
+        "source": "iPhone 17",
+        "region_name": "发布于 上海",
+        "reposts_count": 1,
+        "comments_count": 9,
+        "attitudes_count": 44,
+        "pic_num": 0,
+        "retweeted_status": {
+          "id": "5368844207261451",
+          "mid": "5368844207261451",
+          "bid": "RsSX2ut2b",
+          "created_at": "Tue Nov 24 18:21:10 +0800 2026",
+          "edit_at": "Thu Nov 26 04:42:13 +0800 2026",
+          "user": {
+            "id": "7503440353",
+            "screen_name": "李佳慧UP"
+          },
+          "source": "",
+          "region_name": "发布于 上海",
+          "isLongText": true,
+          "full_text": "💌Invitation Letter from Rose💌\n✨「玫瑰的邀请函」🌹李佳慧生日会✨\n📌场地：NSE COSMOS\n📍地址：上海市虹口区东长治路866号 AIA友邦金融中心4楼\n⏰生日会时间：2026年12月6日（周日）18:00\n⏰电子票核验：12月6日 17:20\n\n🎫开票时间：2026年11月24日20:00\n🔗一键传送门：网页链接\n\n“也许世界上有五千朵和你一模一样的花，但只有你是我独一无二的玫瑰。”🦊👑🪐\n带着玫瑰的邀请函💌，一起来赴这场和李佳慧的约会吧\n——— #玫瑰的邀请函#  生日会🎂官宣福利 ———\n\n关注我，转发 + 评论 + 点赞本条微博\n11月30日 20:00 抽 3位朋友现场见：\n@微博抽奖平台 \n🎫 一等奖（1位）：VIP 票 × 1 \n🎟️ 二等奖（2张）：普通票 × 2 抽奖详情",
+          "links": [
+            {
+              "label": "网页链接",
+              "url": "https://weibo.cn/sinaurl?u=https%3A%2F%2Fwap.showstart.com%2Fpages%2Factivity%2Fdetail%2Fdetail%3FactivityId%3D316647%26ssfrom%3Duser-24942104"
+            },
+            {
+              "label": "抽奖详情",
+              "url": "https://lottery.media.weibo.com/lottery/h5/history/list?mid=5368844207261451"
+            }
+          ],
+          "pic_num": 2,
+          "pics": [
+            {
+              "pid": "008bNFBvgy1ijddkvpvwtj31jk2bce28",
+              "url": "https://wx3.sinaimg.cn/mw2000/008bNFBvgy1ijddkvpvwtj31jk2bce28.jpg",
+              "width": 2000,
+              "height": 3000
+            },
+            {
+              "pid": "008bNFBvgy1ijejpahkpjj30u07zte86",
+              "url": "https://wx1.sinaimg.cn/mw2000/008bNFBvgy1ijejpahkpjj30u07zte86.jpg",
+              "width": 1080,
+              "height": 10361
+            }
+          ],
+          "media_summary": "配有生日会主海报和活动详情长图；长图将王安妮列为生日会嘉宾。"
+        }
+      },
+      "display": {
+        "date": "2026-11-24",
+        "platform": "weibo",
+        "tag": "玫瑰的邀请函",
+        "title": "受邀担任李佳慧生日会嘉宾",
+        "excerpt": "一些梦幻联动来了[馋嘴]",
+        "note": "王安妮转发李佳慧的生日会公告。活动定于12月6日在上海NSE COSMOS举行，公告配图将她列为嘉宾。",
+        "source": "https://m.weibo.cn/status/RsSZF5dLD",
+        "kind": "活动预告",
+        "post_id": "5368845831244565",
+        "published_at": "Tue Nov 24 18:27:37 +0800 2026",
+        "related_posts": [],
+        "confidence": "high",
+        "review_status": "manually_reviewed"
+      }
+    },
+    {
+      "id": "5368750364952890",
+      "raw": {
+        "id": "5368750364952890",
+        "mid": "5368750364952890",
+        "bid": "RsQvGkMtk",
+        "created_at": "Tue Nov 24 12:08:16 +0800 2026",
+        "text": "兔来🐰",
+        "source": "iPhone 17",
+        "region_name": "发布于 上海",
+        "reposts_count": 2,
+        "comments_count": 10,
+        "attitudes_count": 41,
+        "pic_num": 0,
+        "retweeted_status": {
+          "id": "5368748283528217",
+          "mid": "5368748283528217",
+          "bid": "RsQskeNQJ",
+          "created_at": "Tue Nov 24 12:00:00 +0800 2026",
+          "edit_at": "Tue Nov 24 15:06:55 +0800 2026",
+          "user": {
+            "id": "6395178860",
+            "screen_name": "TSH48"
+          },
+          "source": "微博网页版",
+          "region_name": "发布于 上海",
+          "text": "🐇.*・゜┈┈┈┈┈┈┈┈\n\n「最初的兔子」✖️ 王安妮 \n         预告照公开💖\n\n┈┈┈┈┈┈┈┈┈゜・*.🐇\n\n距离《#最初的兔子# 》音源上线 & 初披露舞台还有4天✨  \n🐰 敬请期待 ‧₊˚⋆♡̷☆₊ \nAKB48TeamSH TSH48组合 \n#七号打歌中心#",
+          "pic_num": 1,
+          "pics": [
+            {
+              "pid": "006YNwa8gy1ij9jv8wibjj32yo4g0hdw",
+              "url": "https://wx3.sinaimg.cn/mw2000/006YNwa8gy1ij9jv8wibjj32yo4g0hdw.jpg",
+              "width": 2048,
+              "height": 3072
+            }
+          ],
+          "media_summary": "一张王安妮身穿白色服装、在柳枝旁抬头望向上方的个人预告照。"
+        }
+      },
+      "display": {
+        "date": "2026-11-24",
+        "platform": "weibo",
+        "tag": "最初的兔子",
+        "title": "《最初的兔子》个人预告照公开",
+        "excerpt": "兔来🐰",
+        "note": "王安妮转发了TSH48公布的个人预告照。团方同时提示，距歌曲上线和首次舞台演出还有四天。",
+        "source": "https://m.weibo.cn/status/RsQvGkMtk",
+        "kind": "新曲相关",
+        "post_id": "5368750364952890",
+        "published_at": "Tue Nov 24 12:08:16 +0800 2026",
+        "related_posts": [],
+        "confidence": "high",
+        "review_status": "manually_reviewed"
+      }
+    },
+    {
       "id": "5363422499439912",
       "raw": {
         "id": "5363422499439912",
