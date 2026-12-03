@@ -1,6 +1,17 @@
 {
-  "updated": "2026-09-09",
+  "updated": "2026-12-03",
   "items": [
+    {
+      "date": "2026-12-03",
+      "displayDate": "2026.12.03",
+      "label": "活动预告",
+      "labelJa": "公演のお知らせ",
+      "title": "王安妮参演程乐歆生日公演",
+      "body": "12 月 6 日（周日）13:00–15:00，上海 NSE COSMOS。TSH48 官网已将王安妮列入参演名单。",
+      "href": "https://tsh48.com.cn/event/117",
+      "linkLabel": "查看官方公演与名单 ↗",
+      "theme": "red"
+    },
     {
       "date": "2026-09-26",
       "publishAt": "2026-09-26T00:00:00+09:00",
